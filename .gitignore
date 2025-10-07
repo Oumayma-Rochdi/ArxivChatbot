@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Environment Variables
+.env
+.env.local
+
+# Data Files (trop volumineux pour Git)
+data/data_source/*.json
+data/data_source/*.csv
+data/processed/*.json
+data/processed/*.csv
+data/search_index/
+*.npy
+*.bin
+*.pkl
+*.pickle
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+# Large data files (use GitHub Releases instead)
+data/search_index/papers_data.json
+data/search_index/embeddings.npy
+data/search_index/faiss_index.bin
+data/data_source/*.json
+data/processed/*.json
+
+# Keep small files
+!data/sample_papers.json
+!data/search_index/metadata.json
